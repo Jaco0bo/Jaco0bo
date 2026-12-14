@@ -2,7 +2,7 @@
   <img src="./assets/profile-header.svg" width="100%" alt="Jacobo — Systems Engineering graduate from Colombia" />
 </p>
 
-I'm **Jacobo**, a **Systems Engineering graduate from Colombia**. This is where I share my projects, experiments, and learning through code.
+I'm **Jacob**, a final-year **Systems Engineering** student (coursework completed, graduating April 2027) from Colombia.**. This is where I share my projects, experiments, and learning through code.
 
 <p>
   <a href="https://www.linkedin.com/in/andr%C3%A9s-jacobo-sep%C3%BAlveda-s%C3%A1nchez-908430251/">LinkedIn ↗</a>
